@@ -151,7 +151,7 @@ python pipeline/embedder.py
 
 ## Deployment (Docker + Modes)
 
-### 🩺 Modes
+### Modes
 
 #### 1) FastAPI (default)
 - Set: `RUN_MODE=fastapi`  
@@ -171,7 +171,7 @@ python pipeline/embedder.py
 
 ---
 
-### 📦 Docker Setup
+### Docker Setup
 
 #### Pull prebuilt image
 ```bash
@@ -190,7 +190,7 @@ docker run -d -p 7860:7860 -e RUN_MODE=gradio -e GEMINI_API_KEY_1=<YOUR_API_KEY>
 
 ---
 
-### ⚡ API Usage Example
+### API Usage Example
 **Endpoint:** `POST /chat`  
 ```json
 {
