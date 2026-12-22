@@ -17,8 +17,7 @@ It leverages semantic embeddings (FAISS) and syntactic search (BM25) to fetch re
 9. [Environment Variables](#environment-variables)
 10. [Pipeline Details](#pipeline-details)
 11. [FAQ](#faq)
-12. [Contributing](#contributing)
-13. [License](#license)
+12. [License](#license)
 
 ---
 
@@ -260,14 +259,5 @@ python scripts/generate_embeddings.py
 
 ---
 
-## Contributing
-- Fork repo
-- Create branch: `git checkout -b feature/your-feature`
-- Commit changes
-- Push: `git push origin feature/your-feature`
-- Open PR
-
----
-
 ## License
-This project is licensed under the [Apache 2.0 License](https://github.com/iaakashkr/medical-chatbot-rag/blob/main/LICENSE) © 2025 Akash Kumar
+All rights reserved. This code is shared for portfolio viewing only and may not be used, copied or modified without written permission. See `LICENSE`. For permission or licensing, email akashdhanbad16@gmail.com.
